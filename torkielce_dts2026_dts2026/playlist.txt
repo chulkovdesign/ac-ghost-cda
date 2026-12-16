@@ -6,8 +6,20 @@ lsize=1.00
 tx=0.640
 ty=0.500
 tsize=1.00
+order=1
+seed=14826
+dmg=1
+snd=1
+flash=1
+hard=0
+scr=1
+hitk=10
+body=15
+susp=30
+force=100
+bright=100
+vol=100
 run_1.ghost play=1 offset=0.0
-run_4.ghost play=1 offset=8.0
-run_5.ghost play=1 offset=16.0
-run_6.ghost play=1 offset=24.0
-run_7.ghost play=1 offset=32.0
+run_2.ghost play=1 offset=8.0
+run_3.ghost play=1 offset=16.0
+run_4.ghost play=1 offset=24.0
