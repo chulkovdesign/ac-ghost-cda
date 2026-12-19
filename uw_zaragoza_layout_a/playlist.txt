@@ -21,5 +21,10 @@ force=100
 bright=100
 vol=100
 run_1.ghost play=1 offset=0.0
-run_2.ghost play=1 offset=8.0
-run_3.ghost play=1 offset=16.0
+run_2.ghost play=1 offset=5.0
+run_3.ghost play=1 offset=10.0
+run_4.ghost play=1 offset=15.0
+run_5.ghost play=1 offset=20.0
+run_6.ghost play=1 offset=25.0
+run_7.ghost play=1 offset=30.0
+run_8.ghost play=1 offset=35.0
