@@ -6,9 +6,9 @@ lsize=1.00
 tx=0.640
 ty=0.500
 tsize=1.00
-order=1
-seed=29095
-gap=4
+order=2
+seed=39864
+gap=5
 dmg=1
 snd=1
 flash=1
@@ -21,6 +21,10 @@ force=100
 bright=100
 vol=100
 run_1.ghost play=1 offset=0.0
-run_2.ghost play=1 offset=4.0
-run_3.ghost play=1 offset=8.0
-run_4.ghost play=1 offset=12.0
+run_2.ghost play=1 offset=5.0
+run_3.ghost play=1 offset=10.0
+run_4.ghost play=1 offset=15.0
+run_5.ghost play=1 offset=20.0
+run_6.ghost play=1 offset=25.0
+run_7.ghost play=1 offset=30.0
+run_8.ghost play=1 offset=35.0
