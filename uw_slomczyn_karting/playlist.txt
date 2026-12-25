@@ -20,6 +20,6 @@ susp=30
 force=100
 bright=100
 vol=100
-run_1.ghost play=1 offset=0.0
-run_2.ghost play=1 offset=5.0
+run_1.ghost play=0 offset=0.0
+run_2.ghost play=1 offset=0.0
 run_3.ghost play=1 offset=10.0
